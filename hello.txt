@@ -1,1 +1,7 @@
-Hello Git 
+echo "# git-workshop-67703045" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Job281243/git-workshop-67703045.git
+git push -u origin main
